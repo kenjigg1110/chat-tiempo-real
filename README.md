@@ -8,7 +8,7 @@ todos los usuarios conectados.
 
 ## 🔗 Enlace de la app
 
-**App en línea:** _(pegar aquí el enlace de Render, por ejemplo https://chat-tiempo-real.onrender.com)_
+**App en línea:** https://chat-tiempo-real-mzro.onrender.com
 
 > ⚠️ El primer acceso puede tardar **~1 minuto**: el plan gratuito de Render "duerme" el
 > servicio cuando nadie lo usa y lo despierta con la primera visita.
